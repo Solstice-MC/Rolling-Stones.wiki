@@ -1,7 +1,7 @@
 # Meta
 
-[Releases](https://github.com/Solstice-MC/Rolling-Stones/wiki)
-[Releases](https://github.com/Solstice-MC/Rolling-Stones/releases)
+- [[Releases]](https://github.com/Solstice-MC/Rolling-Stones/wiki)
+- [[Releases]](https://github.com/Solstice-MC/Rolling-Stones/releases)
 
 # Features
 

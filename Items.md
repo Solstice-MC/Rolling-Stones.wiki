@@ -1,0 +1,1 @@
+- [Simple Smithing Stone](https://github.com/Solstice-MC/Rolling-Stones/wiki/Simple-Smithing-Stone)
